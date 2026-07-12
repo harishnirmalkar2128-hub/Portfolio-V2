@@ -1,0 +1,370 @@
+/* ==========================================================
+   CINEMATIC SUNSET PORTFOLIO THEME
+   Premium UI/UX CSS
+========================================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================
+   ROOT COLORS (Dark Theme Default)
+========================================================== */
+
+:root{
+    --bg:#1A1817;
+    --surface:#22201f;
+
+    --primary:#FFA826;
+    --secondary:#FFD07B;
+
+    --white:#FFFFFF;
+    --silver:#A0A0A0;
+
+    --border:#2c2a29;
+
+    --transition:0.35s ease;
+}
+
+/* ==========================================================
+   LIGHT MODE OVERRIDES ☀️ (Smooth Shift Fixed)
+========================================================== */
+
+body.light-theme {
+    --bg: #F4F2F0;
+    --surface: #FFFFFF;
+    --white: #1A1817;
+    --silver: #555250;
+    --border: #E2E0DE;
+}
+
+/* Force override the entire body layout background */
+body.light-theme,
+body.light-theme section,
+body.light-theme #about,
+body.light-theme #about-edu,
+body.light-theme #skills,
+body.light-theme #projects,
+body.light-theme #certificates-resume,
+body.light-theme #contact,
+body.light-theme fixed {
+    background-color: var(--bg) !important;
+    background: var(--bg) !important;
+}
+
+/* Force fix invisible headers and descriptions */
+body.light-theme h1, 
+body.light-theme h2, 
+body.light-theme h3, 
+body.light-theme h4,
+body.light-theme .text-white,
+body.light-theme .text-\[\#FFFFFF\] {
+    color: var(--white) !important;
+}
+
+/* Force fix gray body copy description lines */
+body.light-theme p,
+body.light-theme .text-\[\#A0A0A0\],
+body.light-theme .text-gray-500,
+body.light-theme .text-gray-400 {
+    color: var(--silver) !important;
+}
+
+/* Fix navbar structure look */
+body.light-theme nav {
+    background-color: rgba(244, 242, 240, 0.9) !important;
+    border-color: var(--border) !important;
+}
+body.light-theme nav a {
+    color: var(--silver) !important;
+}
+body.light-theme nav a:hover {
+    color: var(--primary) !important;
+}
+
+/* Fix nested container cards */
+body.light-theme .card,
+body.light-theme .bg-\[\#22201f\],
+body.light-theme .bg-\[\#22201f\]\/40 {
+    background-color: var(--surface) !important;
+    border-color: var(--border) !important;
+}
+
+/* ==========================================================
+   GLOBAL
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+    color:var(--white);
+    font-family:'Poppins',sans-serif;
+    line-height:1.7;
+    overflow-x:hidden;
+    transition: background var(--transition), color var(--transition);
+}
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    color:var(--white);
+    font-weight:700;
+    line-height:1.2;
+    transition: color var(--transition);
+}
+
+p{
+    color:var(--silver);
+    transition: color var(--transition);
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+    transition:var(--transition);
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ==========================================================
+   SECTIONS
+========================================================== */
+
+section{
+    padding:100px 0;
+    transition: background var(--transition);
+}
+
+.section-title{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.section-subtitle{
+    color:var(--silver);
+    max-width:650px;
+}
+
+/* ==========================================================
+   CARDS
+========================================================== */
+
+.card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:30px;
+    transition:var(--transition);
+}
+
+.card:hover{
+    border-color:var(--primary);
+    transform:translateY(-8px);
+    box-shadow:
+        0 0 12px rgba(255,168,38,.35),
+        0 0 28px rgba(255,168,38,.30),
+        0 0 55px rgba(255,168,38,.15);
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.btn{
+    display:inline-block;
+    padding:14px 34px;
+    background:var(--primary);
+    color:#111 !important;
+    font-weight:600;
+    border:none;
+    border-radius:999px;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.btn:hover{
+    background:var(--secondary);
+    transform:translateY(-3px);
+    box-shadow:
+        0 0 10px rgba(255,168,38,.60),
+        0 0 25px rgba(255,168,38,.55),
+        0 0 45px rgba(255,168,38,.40),
+        0 0 70px rgba(255,168,38,.25);
+}
+
+/* ==========================================================
+   NAVBAR
+========================================================== */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+    background:var(--bg);
+    opacity: 0.95;
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+    transition: background var(--transition), border-color var(--transition);
+}
+
+nav a{
+    color:var(--silver);
+    font-weight:500;
+}
+
+nav a:hover,
+nav a.active{
+    color:var(--primary);
+    text-shadow:0 0 10px rgba(255,168,38,.5);
+}
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:800;
+}
+
+.hero span{
+    color:var(--primary);
+    text-shadow:
+        0 0 12px rgba(255,168,38,.50),
+        0 0 35px rgba(255,168,38,.25);
+}
+
+.hero p{
+    margin:20px 0 35px;
+}
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+input,
+textarea{
+    width:100%;
+    padding:15px 18px;
+    background:var(--surface);
+    color:var(--white);
+    border:1px solid var(--border);
+    border-radius:12px;
+    font-family:'Poppins',sans-serif;
+    transition:var(--transition);
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border-color:var(--primary);
+    box-shadow:
+        0 0 12px rgba(255,168,38,.35);
+}
+
+::placeholder{
+    color:#8f8f8f;
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+footer{
+    padding:30px 0;
+    text-align:center;
+    color:var(--silver);
+    border-top:1px solid var(--border);
+    transition: border-color var(--transition);
+}
+
+/* ==========================================================
+   CUSTOM SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+    width:12px;
+}
+
+::-webkit-scrollbar-track{
+    background:#131111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(
+        180deg,
+        #FFD07B,
+        #FFA826
+    );
+    border-radius:20px;
+    border:2px solid #131111;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#FFA826;
+}
+
+/* Firefox */
+*{
+    scrollbar-width:thin;
+    scrollbar-color:#FFA826 #131111;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width:768px){
+    section{
+        padding:70px 0;
+    }
+
+    .hero h1{
+        font-size:2.7rem;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+    }
+}
