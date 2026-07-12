@@ -31,4 +31,11 @@ Welcome to **Version 2.0** of my personal developer web terminal interface. This
 ├── 📄 resume.pdf      # Latest verified tech resume artifact
 └── 📝 README.md       # Interactive system manual & documentation
 
+🛠️ Tech Stack & Tools
+Frontend Foundation: HTML5, Tailwind CSS
 
+System Operations: Linux CLI, Bash scripting fundamentals
+
+Cloud & Inspection: Microsoft Azure, Wireshark packet analysis
+
+Version Control: Git & GitHub ecosystem
