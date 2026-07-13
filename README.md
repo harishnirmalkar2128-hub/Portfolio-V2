@@ -1,32 +1,37 @@
-# 💻 Personal Developer Portfolio (v2.0)
+# 🌐 Personal Portfolio - Version 2.0
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-2.0.0-FFA826?style=for-the-badge" alt="Version" />
-  <img src="https://img.shields.io/badge/Environment-Production-brightgreen?style=for-the-badge" alt="Environment" />
-  <img src="https://img.shields.io/badge/Maintained%3F-Yes-blue?style=for-the-badge" alt="Maintained" />
-</p>
+A premium, responsive, and minimalist developer portfolio web architecture designed to showcase system metrics, cloud telemetry, and engineering projects.
 
 ---
 
-> 🎯 *"Har din ek naya savera hai" (New Day, New Learning)* — Operating every technical stack with a steady, pressure-free mind using the **Mindset Approach**. 🚀
-
-Welcome to **Version 2.0** of my personal developer web terminal interface. This centralized hub tracks my academic roadmap as a Master of Computer Applications (MCA) student, verified system administration tools, and upcoming cloud infrastructure security models.
-
----
-
-### ⚙️ Live Architecture & Upgrades
-
-* 🌗 **Dynamic Theme Engine:** Seamless dark-to-light template shifting utilizing robust custom CSS variables.
-* 📄 **Inline Document Previewer:** Integrated a JavaScript-powered interactive pop-up modal to access the resume asset directly in-browser.
-* ⚡ **Responsive Matrix:** Optimized layout grids featuring cross-device compatibility for clean accessibility.
+## 🚀 Key Modules & Infrastructure
+* **🛡️ Cybersecurity Core Focus Area:** Custom layout integration presenting dedicated sections for cloud defense, network analysis, and directory permission roadmaps.
+* **📊 Live GitHub Telemetry Widget:** Implemented a dynamic activity matrix tracking open-source coding consistency in real-time.
+* **🗺️ Adaptive Navigation Flow:** A clean, optimized top navbar configuration for rapid system shortcut redirection nodes.
+* **🚀 Smooth Scroll-to-Top Node:** Integrated an express elevator floating scroll animation script for seamless UI/UX execution.
 
 ---
 
-### 📂 Repository File System
+## 🛠️ Tech Stack & Architecture
+* **Frontend UI Framework:** HTML5, Tailwind CSS (Utility-first configuration matrix)
+* **Scripts & Telemetry:** Vanilla JavaScript (DOM manipulation, window scroll events API)
+* **Version Control Environment:** Git & GitHub Pages deployment pipeline
 
-```text
-📂 portfolio-v2/
-├── 📄 index.html      # Main operational framework & UI nodes
-├── 🎨 style.css       # Dynamic styles, transitions & theme overrides
-├── 📄 resume.pdf      # Latest verified tech resume artifact
-└── 📝 README.md       # Interactive system manual & documentation
+---
+
+## ⚙️ Development System Blueprint
+To preview or deploy this repository node locally on your system architecture:
+
+1. **Clone the remote repository pipeline:**
+   ```bash
+   git clone [https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git](https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git)
+---
+
+## ✍️ Let's Connect!
+
+| Profile Details | Links & Networks |
+| :--- | :--- |
+| **Name** 🧑‍💻 | Harish Nirmalkar |
+| **Education** 🎓 | MCA Student @ Rungta International Skills University |
+| **Let's Talk** 💬 | Open for collaborations, learning discussions, or just a friendly hi! |
+| **Professional** 💼 | [Connect on LinkedIn 🌐](https://linkedin.com/in/harish-nirmalkar-b23776394) |
