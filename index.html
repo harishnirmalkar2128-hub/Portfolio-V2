@@ -126,32 +126,38 @@
 
 <body>
 
+<!-- Fullscreen Operational Loading Layer -->
+<div id="app-preloader" class="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#121212] transition-opacity duration-500">
+    <!-- Spinning Loader Node -->
+    <div class="w-16 h-16 border-4 border-t-orange-500 border-r-transparent border-b-orange-500 border-l-transparent rounded-full animate-spin"></div>
+    <!-- Loading Metadata Text -->
+    <p class="mt-4 text-orange-400 font-mono text-sm tracking-widest animate-pulse">INITIALIZING SOC INTERFACE...</p>
+</div>
+
 <!-- ================= NAVBAR ================= -->
 
 <nav class="fixed top-0 left-0 w-full z-50 bg-[#1A1817]/90 backdrop-blur-lg border-b border-[#2c2a29] transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center w-full">
 
-        <!-- Logo stays on the left edge -->
         <h1 class="text-2xl font-black text-[#FFA826] tracking-widest flex-shrink-0">
             HN
         </h1>
 
-        <!-- Menu links shifted to the right edge and linked correctly -->
-      <div class="space-x-8 hidden md:flex mr-4">
-    <a href="#about" class="hover:text-[#FFA826] transition">Home</a>
-    <a href="#about-edu" class="hover:text-[#FFA826] transition">About & Edu</a>
-    <a href="#skills" class="hover:text-[#FFA826] transition">Skills</a>
-    <a href="#projects" class="hover:text-[#FFA826] transition">Projects</a>
-    <a href="#certificates-resume" class="hover:text-[#FFA826] transition">Certificates & Resume</a>
-    <a href="#contact" class="hover:text-[#FFA826] transition">Contact</a>
-</div>
+        <div class="space-x-8 hidden md:flex items-center mr-4">
+            <a href="#about" class="hover:text-[#FFA826] transition text-gray-300">Home</a>
+            <a href="#about-edu" class="hover:text-[#FFA826] transition text-gray-300">About Me</a>
+            <a href="#github-activity" class="hover:text-[#FFA826] transition text-gray-300">Activity</a>
+            <a href="#skills" class="hover:text-[#FFA826] transition text-gray-300">Skills</a>
+            <a href="#projects" class="hover:text-[#FFA826] transition text-gray-300">Projects</a>
+            <a href="#certificates-resume" class="hover:text-[#FFA826] transition text-gray-300">Certificates</a>
+            <a href="#contact" class="hover:text-[#FFA826] transition text-gray-300">Contact</a>
             
-            <!-- Toggle Button stays on the far right edge -->
-            <button onclick="toggleTheme()" class="px-4 py-2 rounded-full border border-[#FFA826] text-[#FFA826] hover:bg-[#FFA826] hover:text-black font-bold transition duration-300 text-xs flex-shrink-0">
-                条 Toggle Theme
-            </button>
+            </a>
         </div>
-
+        
+        <button onclick="toggleTheme()" class="px-4 py-2 rounded-full border border-[#FFA826] text-[#FFA826] hover:bg-[#FFA826] hover:text-black font-bold transition duration-300 text-xs flex-shrink-0">
+            条 Toggle Theme
+        </button>
     </div>
 </nav>
 
@@ -247,7 +253,7 @@ View My Work
                             Master of Computer Applications (MCA)
                         </h3>
                         <p class="text-[#FFA826] text-xs font-semibold tracking-wider uppercase mb-2">
-                            2025 - Present • 2nd Semester
+                            2025 - Present • 3rd Semester
                         </p>
                         <p class="text-[#A0A0A0] text-sm font-medium mb-1">
                             Rungta International Skills University
@@ -277,7 +283,91 @@ View My Work
             </div>
 
         </div>
+<!-- BOTTOM ROW: Full-Width Beautiful Resume Section (Added Responsive Margin Top) -->
+<div class="mt-12 md:mt-16 bg-[#22201f]/40 border border-gray-800 p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center justify-between text-center md:text-left gap-6 w-full">
+    <div class="flex items-center space-x-6 flex-col md:flex-row text-center md:text-left">
+        <span class="text-5xl md:mb-0 mb-3">📄</span>
+        <div>
+            <h3 class="text-2xl font-bold text-white mb-2">My Professional Resume</h3>
+            <p class="text-[#A0A0A0] text-sm max-w-xl leading-relaxed">View my updated resume directly inside the browser or download the PDF file to check my full MCA technical roadmap.</p>
+        </div>
+    </div>
+    
+    <!-- Dual Action Buttons Area -->
+    <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto flex-shrink-0">
+        <!-- Button 1: Dynamic Pop-up Previewer -->
+        <button onclick="openCertModal('resume.pdf')" class="w-full sm:w-auto px-6 py-4 rounded-full border border-[#FFA826] text-[#FFA826] font-bold hover:bg-[#FFA826] hover:text-black transition duration-300 text-sm">
+            👁️ View Resume
+        </button>
 
+        <!-- Button 2: Direct Storage Download -->
+        <a href="resume.pdf" download="Harish_Nirmalkar_Resume.pdf" class="w-full sm:w-auto">
+            <button class="btn w-full px-8 py-4 rounded-full bg-[#FFA826] text-black font-bold gold-glow text-sm">
+                📥 Download PDF
+            </button>
+        </a>
+    </div>
+</div>
+    </div>
+</section>
+
+<section id="github-activity" class="mt-12 md:mt-16 w-full max-w-7xl mx-auto px-4">
+    <div class="text-center mb-10">
+        <h2 class="text-4xl font-black text-white tracking-widest">GitHub Activity</h2>
+        <p class="text-[#A0A0A0] text-sm mt-2 font-mono">My coding activity and open source journey.</p>
+    </div>
+
+    <div class="bg-[#22201f]/40 border border-gray-800 p-8 rounded-2xl shadow-xl w-full flex flex-col gap-8 relative overflow-hidden">
+        
+        <div class="absolute left-1/2 top-1/2 -z-10 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#FFA826]/5 blur-[100px]"></div>
+
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-b border-gray-800/60 pb-6 relative z-10">
+            
+            <div class="flex items-center space-x-6 flex-col md:flex-row text-center md:text-left">
+                <div class="relative w-20 h-20 rounded-full overflow-hidden border-4 border-[#FFA826]/70 ring-4 ring-[#FFA826]/10 shadow-[0_0_25px_rgba(255,168,38,0.3)] mb-4 md:mb-0">
+                    <img id="gh-avatar" src="https://github.com/harishnirmalkar2128-hub.png" alt="GitHub Avatar" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 id="gh-name" class="text-3xl font-bold text-white">Harish Nirmalkar</h3>
+                    <p id="gh-login" class="text-[#FFA826] font-mono text-sm mt-0.5">@harishnirmalkar2128-hub</p>
+                    <a href="https://github.com/harishnirmalkar2128-hub" target="_blank" class="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-[#FFA826] px-5 py-2.5 text-black font-bold text-xs tracking-wide transition-all duration-300 hover:scale-105 hover:bg-[#ffb74d]">
+                        View Profile ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex gap-4 w-full md:w-auto justify-center">
+                <div class="bg-[#1a1918]/60 border border-gray-800 p-5 text-center min-w-[100px] rounded-2xl">
+                    <span id="gh-repos" class="block text-3xl font-bold text-[#FFA826]">14</span>
+                    <p class="mt-1 text-[10px] text-gray-400 font-mono uppercase tracking-wider">Repos</p>
+                </div>
+                <div class="bg-[#1a1918]/60 border border-gray-800 p-5 text-center min-w-[100px] rounded-2xl">
+                    <span id="gh-followers" class="block text-3xl font-bold text-[#FFA826]">0</span>
+                    <p class="mt-1 text-[10px] text-gray-400 font-mono uppercase tracking-wider">Followers</p>
+                </div>
+                <div class="bg-[#1a1918]/60 border border-gray-800 p-5 text-center min-w-[100px] rounded-2xl">
+                    <span id="gh-following" class="block text-3xl font-bold text-[#FFA826]">0</span>
+                    <p class="mt-1 text-[10px] text-gray-400 font-mono uppercase tracking-wider">Following</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full overflow-x-auto pt-4 text-center relative z-10">
+            <h4 class="text-white font-bold text-sm mb-4 font-mono tracking-wide text-left pl-2">📊 Annual Contribution Framework</h4>
+            <img src="https://github-readme-activity-graph.vercel.app/graph?username=harishnirmalkar2128-hub&bg_color=1a191800&color=FFA826&line=FFA826&point=ffffff&area=true&hide_border=true" alt="Harish GitHub Dynamic Activity Tracker" class="mx-auto my-0 block max-w-full h-auto" />
+            
+            <div class="flex justify-between items-center text-xs text-[#A0A0A0] font-mono mt-4 px-2">
+                <span>Synchronized live container index</span>
+                <div class="flex items-center gap-1.5">
+                    <span>Less</span>
+                    <span class="w-3 h-3 bg-[#22201f] border border-gray-700 rounded-sm"></span>
+                    <span class="w-3 h-3 bg-[#8f5a11] rounded-sm"></span>
+                    <span class="w-3 h-3 bg-[#c7821c] rounded-sm"></span>
+                    <span class="w-3 h-3 bg-[#ffa826] rounded-sm"></span>
+                    <span>More</span>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -370,6 +460,25 @@ Essential domains and baseline building blocks I am actively exploring.
         </div>
     </div>
 </section>
+
+
+
+<script>
+    // System command to fetch exact metrics dynamically from official GitHub API
+    document.addEventListener("DOMContentLoaded", function() {
+        fetch("https://api.github.com/users/harishnirmalkar2128-hub")
+            .then(response => response.json())
+            .then(data => {
+                if(data.public_repos !== undefined) {
+                    document.getElementById("gh-repos").innerText = data.public_repos;
+                    document.getElementById("gh-followers").innerText = data.followers;
+                    document.getElementById("gh-following").innerText = data.following;
+                    if(data.name) document.getElementById("gh-name").innerText = data.name;
+                }
+            })
+            .catch(error => console.error("Error fetching live logs:", error));
+    });
+</script>
 
 <!-- ================= CERTIFICATIONS & RESUME ================= -->
 <section id="certificates-resume" class="py-24">
@@ -472,32 +581,6 @@ Essential domains and baseline building blocks I am actively exploring.
                 </div>
             </div>
         </div>
-        
-        <!-- BOTTOM ROW: Full-Width Beautiful Resume Section -->
-<div class="bg-[#22201f]/40 border border-gray-800 p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center justify-between text-center md:text-left gap-6 w-full">
-    <div class="flex items-center space-x-6 flex-col md:flex-row text-center md:text-left">
-        <span class="text-5xl md:mb-0 mb-3">📄</span>
-        <div>
-            <h3 class="text-2xl font-bold text-white mb-2">My Professional Resume</h3>
-            <p class="text-[#A0A0A0] text-sm max-w-xl leading-relaxed">View my updated resume directly inside the browser or download the PDF file to check my full MCA technical roadmap.</p>
-        </div>
-    </div>
-    
-    <!-- Dual Action Buttons Area -->
-    <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto flex-shrink-0">
-        <!-- Button 1: Dynamic Pop-up Previewer -->
-        <button onclick="openCertModal('resume.pdf')" class="w-full sm:w-auto px-6 py-4 rounded-full border border-[#FFA826] text-[#FFA826] font-bold hover:bg-[#FFA826] hover:text-black transition duration-300 text-sm">
-            👁️ View Resume
-        </button>
-
-        <!-- Button 2: Direct Storage Download -->
-        <a href="resume.pdf" download="Harish_Nirmalkar_Resume.pdf" class="w-full sm:w-auto">
-            <button class="btn w-full px-8 py-4 rounded-full bg-[#FFA826] text-black font-bold gold-glow text-sm">
-                📥 Download PDF
-            </button>
-        </a>
-    </div>
-</div>
 
     </div>
 </section>
@@ -658,15 +741,76 @@ Essential domains and baseline building blocks I am actively exploring.
 
 </section>
 
-<!-- ================= FOOTER ================= -->
+<!-- ==================== MODERN MINIMAL FOOTER ==================== -->
+<footer class="mt-16 border-t border-gray-800/60 bg-[#141211] py-8 font-mono text-xs text-gray-500">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 w-full">
+        
+        <!-- Left Side: Clean Branding & Compact Motto -->
+        <div class="flex items-center gap-4 flex-col sm:flex-row text-center sm:text-left">
+            <span class="text-lg font-black text-[#FFA826] tracking-widest">HN</span>
+            <span class="hidden sm:inline text-gray-700">|</span>
+            <span class="text-gray-400 font-medium">
+                ⚡ Mindset Approach: Har din ek naya savera hai
+            </span>
+        </div>
 
-<footer class="border-t border-[#2c2a29] py-8">
+        <!-- Right Side: Clean Social Nodes Only -->
+        <div class="flex items-center gap-4">
+            <!-- LinkedIn Redirect Link -->
+            <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFA826] transition flex items-center gap-1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <span>LinkedIn</span>
+            </a>
+            <span class="text-gray-800">/</span>
+            <!-- GitHub Redirect Link -->
+            <a href="https://github.com/harishnirmalkar2128-hub" target="_blank" rel="noopener noreferrer" class="hover:text-[#FFA826] transition flex items-center gap-1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                <span>GitHub</span>
+            </a>
+        </div>
 
-<div class="text-center text-[#A0A0A0]">
-© 2026 Harish Nirmalkar • All rights reserved.
-</div>
-
+    </div>
+    
+    <!-- Fine Copyright Stamp Underneath -->
+    <div class="max-w-7xl mx-auto px-6 mt-4 pt-4 border-t border-gray-900 text-center text-[10px] text-gray-600 tracking-wider">
+        &copy; 2026 Harish Nirmalkar. All rights reserved.
+    </div>
 </footer>
+<!-- ==================================================================== -->
+
+<!-- ==================== SCROLL TO TOP FLOATING BUTTON ==================== -->
+<button id="scrollToTopBtn" onclick="scrollToTop()" class="fixed bottom-6 right-6 z-50 p-3 rounded-xl border border-gray-800 bg-[#22201f]/80 text-gray-400 hover:text-[#FFA826] hover:border-[#FFA826]/50 backdrop-blur-md transition-all duration-300 translate-y-20 opacity-0 shadow-2xl group cursor-pointer" title="Go to Top">
+    <!-- Smooth Arrow Up Icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="transition-transform group-hover:-translate-y-1">
+        <path d="m18 15-6-6-6 6"/>
+    </svg>
+</button>
+
+<script>
+    const scrollBtn = document.getElementById("scrollToTopBtn");
+
+    // Telemetry scroll event monitor to check page index depth
+    window.onscroll = function() {
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            // Smoothly reveal button when scrolling down
+            scrollBtn.classList.remove("translate-y-20", "opacity-0");
+            scrollBtn.classList.add("translate-y-0", "opacity-100");
+        } else {
+            // Hide button smoothly when near top interface
+            scrollBtn.classList.remove("translate-y-0", "opacity-100");
+            scrollBtn.classList.add("translate-y-20", "opacity-0");
+        }
+    };
+
+    // System execution to trigger smooth upward movement animation
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+</script>
+<!-- ======================================================================= -->
 
 <!-- ================= JAVASCRIPT ENGINE ================= -->
 <script>
@@ -711,6 +855,22 @@ Essential domains and baseline building blocks I am actively exploring.
         this.reset();
     });
 </script>
+
+<!-- ==================== SCRIPT TO HIDE LOADER ==================== -->
+    <script>
+        window.onload = function() {
+            setTimeout(function() {
+                var preloader = document.getElementById('app-preloader');
+                if (preloader) {
+                    preloader.style.opacity = '0';
+                    setTimeout(function() {
+                        preloader.style.display = 'none';
+                    }, 500);
+                }
+            }, 2000); // Strict 2 seconds verification delay
+        };
+    </script>
+    <!-- =============================================================== -->
 
 </body>
 </html>
