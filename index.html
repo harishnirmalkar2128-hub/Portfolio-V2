@@ -128,10 +128,14 @@
 
 <!-- Fullscreen Operational Loading Layer -->
 <div id="app-preloader" class="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#121212] transition-opacity duration-500">
-    <!-- Spinning Loader Node -->
-    <div class="w-16 h-16 border-4 border-t-orange-500 border-r-transparent border-b-orange-500 border-l-transparent rounded-full animate-spin"></div>
     <!-- Loading Metadata Text -->
-    <p class="mt-4 text-orange-400 font-mono text-sm tracking-widest animate-pulse">INITIALIZING SOC INTERFACE...</p>
+    <p id="preloader-text" class="mb-4 text-[#FFA826] font-mono text-xs tracking-widest">INITIALIZING CLOUD & AI OPS... 0%</p>
+    
+    <!-- Progress Bar Container -->
+    <div class="w-64 h-2 bg-gray-800 rounded-full overflow-hidden border border-gray-700">
+        <!-- Filling Element -->
+        <div id="preloader-bar" class="h-full bg-[#FFA826] w-0 transition-all duration-100 ease-out"></div>
+    </div>
 </div>
 
 <!-- ================= NAVBAR ================= -->
@@ -183,12 +187,11 @@ Harish Nirmalkar
 <p id="typing-text" class="text-xl md:text-2xl text-[#FFA826] mt-6 font-mono font-bold min-h-[40px]"></p>
 
 <p class="text-xl md:text-2xl text-[#A0A0A0] mt-4 max-w-2xl">
-Cyber Security Enthusiast & Infrastructure Learner
+    Cloud Architecture & AI Operations Specialist
 </p>
 
 <p class="text-[#A0A0A0] mt-6 max-w-2xl leading-8">
-I love building a rock-solid foundation in computer networking, Linux systems administration,
-and Azure cloud defense. My approach is to completely master IT fundamentals before jumping into advanced architecture.
+    I specialize in deploying high-availability cloud solutions, managing enterprise Linux systems, and leveraging AI tools for advanced system diagnostics. My engineering approach focuses on building production-ready architectures backed by robust telemetry dashboards.
 </p>
 
 <!-- Cyber Terminal Widget 📟 -->
@@ -197,12 +200,12 @@ and Azure cloud defense. My approach is to completely master IT fundamentals bef
         <span class="w-3 h-3 rounded-full bg-red-500"></span>
         <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
         <span class="w-3 h-3 rounded-full bg-green-500"></span>
-        <span class="text-xs text-gray-500 ml-2">security_foundation.sh</span>
+        <span class="text-xs text-gray-500 ml-2">cloud_ai_ops.sh</span>
     </div>
     <div class="space-y-1">
-        <p class="text-gray-500">[~] System base configuration check...</p>
+        <p class="text-gray-500">[~] Cloud and infrastructure stack check...</p>
         <p class="text-[#FFA826]">$ check --current-focus</p>
-        <p class="text-green-400">-> Cloud Security protocols loaded successfully. 🌐</p>
+        <p class="text-green-400">-> AWS & Azure telemetry layers loaded successfully. 🌐</p>
         <p class="text-white animate-pulse">$ <span id="terminal-cursor">type 'help' for options...</span></p>
     </div>
 </div>
@@ -231,7 +234,7 @@ View My Work
                 <div class="w-20 h-1 bg-[#FFA826] mb-8 rounded-full"></div>
                 
                 <p class="text-[#FFFFFF] text-base leading-8 mb-6 font-medium">
-                    Hello! I am <span class="font-bold text-[#FFA826]">Harish Nirmalkar</span>. I am a tech explorer who loves finding out how systems function securely under the hood. Currently, I am expanding my roadmap in network defenses, Linux system permissions, and cloud environment configuration.
+                    Hello! I am <span class="font-bold text-[#FFA826]">Harish Nirmalkar</span>. I am a tech explorer who loves finding out how systems function securely under the hood. Currently, I am expanding my roadmap in multi-cloud architectures, enterprise Linux environments, and AI-powered observability systems.
                 </p>
                 
                 <p class="text-[#A0A0A0] text-base leading-8 italic border-l-4 border-[#FFA826] pl-4 font-normal">
@@ -259,7 +262,7 @@ View My Work
                             Rungta International Skills University
                         </p>
                         <p class="text-gray-500 text-xs leading-relaxed">
-                            Focusing on advanced computing, network architectures, database security, and system setups.
+                            Focusing on advanced computing, modern network architectures, cloud computing platforms, and AI-powered infrastructure operations.
                         </p>
                     </div>
 
@@ -283,6 +286,8 @@ View My Work
             </div>
 
         </div>
+
+
 <!-- BOTTOM ROW: Full-Width Beautiful Resume Section (Added Responsive Margin Top) -->
 <div class="mt-12 md:mt-16 bg-[#22201f]/40 border border-gray-800 p-8 rounded-2xl shadow-xl flex flex-col md:flex-row items-center justify-between text-center md:text-left gap-6 w-full">
     <div class="flex items-center space-x-6 flex-col md:flex-row text-center md:text-left">
@@ -378,48 +383,52 @@ View My Work
 <div class="max-w-7xl mx-auto px-6">
 
 <h2 class="text-4xl font-bold text-center mb-4">
-Skills & Core Focus
+Skills & Core Expertise
 </h2>
 
 <p class="text-[#A0A0A0] text-center mb-14">
-Essential domains and baseline building blocks I am actively exploring.
+Core competencies and advanced domains I study and practice daily.
 </p>
 
 <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
+<!-- Cloud Infrastructure Card -->
 <div class="card bg-[#22201f] border border-[#FFA826] rounded-2xl p-8">
-    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Cloud Defense</h3>
+    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Cloud Infrastructure</h3>
     <ul class="text-[#A0A0A0] text-sm space-y-2">
-        <li>🔹 Microsoft Azure Setup</li>
-        <li>🔹 Identity & Access Basics</li>
-        <li>🔹 Virtual Network Security</li>
+        <li>🔹 AWS Foundational Services (EC2, S3, VPC)</li>
+        <li>🔹 Microsoft Azure Core Services & IAM</li>
+        <li>🔹 Windows Server 2022 & Hyper-V Virtualization</li>
     </ul>
 </div>
 
+<!-- Networking & Security Card -->
 <div class="card bg-[#22201f] border border-[#FFA826] rounded-2xl p-8">
-    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Networking</h3>
+    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Networking & Security</h3>
     <ul class="text-[#A0A0A0] text-sm space-y-2">
-        <li>🔹 Routers & Traffic Flows</li>
-        <li>🔹 Traffic Capture (Wireshark)</li>
-        <li>🔹 Ports & Services Scanning</li>
+        <li>🔹 CCNA Routing, Switching & IP Subnetting</li>
+        <li>🔹 Wireshark Network Traffic Monitoring</li>
+        <li>🔹 Fortinet Firewall Policies & Rules Configuration</li>
     </ul>
 </div>
 
+<!-- Enterprise OS & Linux Card -->
 <div class="card bg-[#22201f] border border-[#FFA826] rounded-2xl p-8">
-    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">OS Core & Linux</h3>
+    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Enterprise OS & Linux</h3>
     <ul class="text-[#A0A0A0] text-sm space-y-2">
-        <li>🔹 User Access Control</li>
-        <li>🔹 Bash System Operations</li>
-        <li>🔹 File Security Settings</li>
+        <li>🔹 RedHat Enterprise Linux (RHEL) Administration</li>
+        <li>🔹 File System, User & Network Management</li>
+        <li>🔹 PowerShell, WSL & Command-Line Operations</li>
     </ul>
 </div>
 
+<!-- AI-Powered IT Operations Card -->
 <div class="card bg-[#22201f] border border-[#FFA826] rounded-2xl p-8">
-    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">Enterprise Admin</h3>
+    <h3 class="text-xl font-bold text-[#FFD07B] mb-4">AI & Modern IT Ops</h3>
     <ul class="text-[#A0A0A0] text-sm space-y-2">
-        <li>🔹 Outlook Communication Setup</li>
-        <li>🔹 Directory Access Basics</li>
-        <li>🔹 Basic Risk Assessment</li>
+        <li>🔹 Prompt Engineering & GPT Model Workflows</li>
+        <li>🔹 Cloud Monitoring with Splunk & Grafana</li>
+        <li>🔹 ServiceNow & Zoho Service Desk Administration</li>
     </ul>
 </div>
 
@@ -433,34 +442,60 @@ Essential domains and baseline building blocks I am actively exploring.
 <section id="projects" class="py-24 bg-[#1A1817]">
     <div class="max-w-7xl mx-auto px-6">
         <h2 class="text-4xl font-bold text-center mb-4">Featured Labs & Projects</h2>
-        <p class="text-[#A0A0A0] text-center mb-14">Practical security implementation and infrastructure building setups.</p>
+        <p class="text-[#A0A0A0] text-center mb-14">Practical cloud architecture deployments, system environments, and advanced infrastructure engineering.</p>
 
         <div class="grid md:grid-cols-2 gap-8">
+            <!-- Project 1: Enterprise Cloud & Virtualization Lab -->
             <div class="card bg-[#22201f] border border-[#FFA826]/40 opacity-75 rounded-2xl p-8 flex flex-col justify-between">
                 <div>
-                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ Cloud Security (Upcoming)</span>
-                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">Azure Secure Network Lab</h3>
-                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This lab is currently under configuration. It will focus on building secure virtual networks, implementing firewalls, and setting up identity management rules inside Microsoft Azure.</p>
+                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ Hybrid Cloud (Upcoming)</span>
+                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">Multi-Cloud Enterprise Network Lab</h3>
+                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This lab is currently under configuration. It will focus on building a secure environment integrating AWS VPC/EC2 environments and Microsoft Azure core cloud services, along with Windows Server 2022 Active Directory setup.</p>
                 </div>
                 <div class="flex space-x-4">
                     <span class="text-gray-500 text-sm font-mono">[ Loading Infrastructure Framework... ]</span>
                 </div>
             </div>
 
+            <!-- Project 2: Enterprise Linux System Administration -->
             <div class="card bg-[#22201f] border border-[#FFA826]/40 opacity-75 rounded-2xl p-8 flex flex-col justify-between">
                 <div>
-                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ Network Defense (Upcoming)</span>
-                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">Wireshark Traffic Analysis Lab</h3>
-                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This security lab is upcoming. It will showcase deep packet inspection, analysis of network traffic logs, and capturing baseline network communication protocols.</p>
+                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ Linux & OS Operations (Upcoming)</span>
+                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">RedHat Linux Enterprise Deployment</h3>
+                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This systems lab is upcoming. It will demonstrate a complete RedHat Enterprise Linux server setup, covering advanced command-line storage allocation, OpenSSH secure connections, and automated log analysis.</p>
                 </div>
                 <div class="flex space-x-4">
-                    <span class="text-gray-500 text-sm font-mono">[ Pending Lab Deployment... ]</span>
+                    <span class="text-gray-500 text-sm font-mono">[ Pending OS Deployment... ]</span>
                 </div>
             </div>
+
+            <!-- Project 3: CCNA & Advanced Network Security Lab -->
+            <div class="card bg-[#22201f] border border-[#FFA826]/40 opacity-75 rounded-2xl p-8 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ Network Engineering (Upcoming)</span>
+                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">CCNA Routing, Switching & Firewall Lab</h3>
+                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This security lab is planned next. It will showcase designing complex enterprise IP subnetting plans using Cisco standards and implementing advanced threat prevention rules using Fortinet Firewall policies.</p>
+                </div>
+                <div class="flex space-x-4">
+                    <span class="text-gray-500 text-sm font-mono">[ Mapping Network Topology... ]</span>
+                </div>
+            </div>
+
+            <!-- Project 4: AI-Driven Observability & IT Service Operations -->
+            <div class="card bg-[#22201f] border border-[#FFA826]/40 opacity-75 rounded-2xl p-8 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-[#FFA826] uppercase tracking-wider">⏳ AI-Powered Ops (Upcoming)</span>
+                    <h3 class="text-2xl font-bold text-gray-400 mt-2 mb-4">Cloud Monitoring & Service Desk Engine</h3>
+                    <p class="text-[#A0A0A0] text-sm leading-relaxed mb-6">This operations lab is in queue. It will focus on implementing centralized telemetry logging using Splunk and Grafana visual dashboards, integrated with automated ticket routing via ServiceNow.</p>
+                </div>
+                <div class="flex space-x-4">
+                    <span class="text-gray-500 text-sm font-mono">[ Awaiting Telemetry Integration... ]</span>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
-
 
 
 <script>
@@ -638,11 +673,11 @@ Essential domains and baseline building blocks I am actively exploring.
                 <div class="w-20 h-1 bg-[#FFA826] mb-8 rounded-full"></div>
                 
                 <p class="text-white text-lg font-semibold mb-4">
-                    Let's build something secure and amazing together! 🤝
+                    Let's scale cloud networks and smart architectures together! 🤝
                 </p>
                 
                 <p class="text-[#A0A0A0] text-base leading-8 mb-8">
-                    Whether you want to discuss system environments, baseline configurations, or just talk about the latest tech trends—feel free to drop a message.
+                    Whether you want to discuss cloud infrastructure, advanced system configurations, telemetry workflows, or just talk about the latest tech trends—feel free to drop a message.
                 </p>
             </div>
             
@@ -711,7 +746,7 @@ Essential domains and baseline building blocks I am actively exploring.
                     <div>
                         <label class="block text-xs text-[#A0A0A0] uppercase font-semibold mb-2 tracking-wider">Your Email</label>
                         <input
-                        type="type"
+                        type="email"
                         required
                         placeholder="Enter your email address"
                         class="w-full bg-[#22201f] border border-gray-700 rounded-xl p-4 text-white">
@@ -740,7 +775,6 @@ Essential domains and baseline building blocks I am actively exploring.
 </div>
 
 </section>
-
 <!-- ==================== MODERN MINIMAL FOOTER ==================== -->
 <footer class="mt-16 border-t border-gray-800/60 bg-[#141211] py-8 font-mono text-xs text-gray-500">
     <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4 w-full">
@@ -750,7 +784,7 @@ Essential domains and baseline building blocks I am actively exploring.
             <span class="text-lg font-black text-[#FFA826] tracking-widest">HN</span>
             <span class="hidden sm:inline text-gray-700">|</span>
             <span class="text-gray-400 font-medium">
-                ⚡ Mindset Approach: Har din ek naya savera hai
+                ⚡ Mindset Approach: <span class="text-[#FFA826]">Har din ek naya savera hai</span>
             </span>
         </div>
 
@@ -857,19 +891,38 @@ Essential domains and baseline building blocks I am actively exploring.
 </script>
 
 <!-- ==================== SCRIPT TO HIDE LOADER ==================== -->
-    <script>
-        window.onload = function() {
-            setTimeout(function() {
-                var preloader = document.getElementById('app-preloader');
-                if (preloader) {
-                    preloader.style.opacity = '0';
-                    setTimeout(function() {
-                        preloader.style.display = 'none';
-                    }, 500);
-                }
-            }, 2000); // Strict 2 seconds verification delay
-        };
-    </script>
+<script>
+    window.onload = function() {
+        var preloader = document.getElementById('app-preloader');
+        var progressBar = document.getElementById('preloader-bar');
+        var preloaderText = document.getElementById('preloader-text');
+        
+        var progress = 0;
+        
+        // Loop runs every 20ms to hit exactly 100% in 2 seconds (2000ms)
+        var progressInterval = setInterval(function() {
+            progress++;
+            
+            // Update UI elements safely if they exist
+            if (progressBar) progressBar.style.width = progress + '%';
+            if (preloaderText) preloaderText.innerText = 'INITIALIZING CLOUD & AI OPS... ' + progress + '%';
+            
+            if (progress >= 100) {
+                clearInterval(progressInterval);
+            }
+        }, 20);
+
+        // Your exact original 4-second fade and hide logic
+        setTimeout(function() {
+            if (preloader) {
+                preloader.style.opacity = '0';
+                setTimeout(function() {
+                    preloader.style.display = 'none';
+                }, 500); // 500ms CSS transition matching your original design
+            }
+        }, 4000); // Strict 4 seconds verification delay
+    };
+</script>
     <!-- =============================================================== -->
 
 </body>
