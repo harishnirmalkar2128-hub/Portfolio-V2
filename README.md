@@ -3,6 +3,8 @@
 A premium, responsive, and minimalist developer portfolio designed to showcase cloud infrastructure telemetry, network architecture, and modern IT operations. 🚀
 
 ---
+LIVE Link : https://harishnirmalkar2128-hub.github.io/Portfolio-V2/
+
 
 ## 🚀 Key Modules & Infrastructure
 * **⚡ Smart Progress Preloader:** An active 0-100% progress counter ("INITIALIZING CLOUD & AI OPS...") running on a smooth, synchronized 2-second interval logic.
