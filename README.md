@@ -49,8 +49,6 @@ A clean, responsive, and minimalist developer portfolio designed to showcase my 
 2. **OS Virtualization & Remote Access Lab:** Setting up virtual machines (Hyper-V), practicing Linux CLI basics, and connecting remotely via RDP, XRDP, and SSH.
 3. **IP Addressing, DHCP & VLAN Lab:** Configuring static IPs, understanding the DHCP DORA process, and mapping network topologies and device roles.
 4. **Wireshark Packet Analysis Lab:** Capturing network traffic in Wireshark and analyzing how threats like Phishing, DoS, and MITM affect the CIA Triad.
-
----
 ---
 
 ## 🔄 Changelog (V1.0 → V2.0)
