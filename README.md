@@ -1,60 +1,63 @@
-# 🌐 Cloud & AI Operations Portfolio - Version 2.0
+# 💻 Harish Nirmalkar | IT Infrastructure & Support Portfolio (V2.0)
 
-A premium, responsive, and minimalist developer portfolio designed to showcase cloud infrastructure telemetry, network architecture, and modern IT operations. 🚀
+A clean, responsive, and minimalist developer portfolio designed to showcase my real, hands-on 1st-semester IT fundamentals across **PC Hardware**, **Operating Systems (Windows & Linux)**, **Networking**, **Cybersecurity**, and **MS Office**. 🚀
 
----
-LIVE Link : https://harishnirmalkar2128-hub.github.io/Portfolio-V2/
-
-
-## 🚀 Key Modules & Infrastructure
-* **⚡ Smart Progress Preloader:** An active 0-100% progress counter ("INITIALIZING CLOUD & AI OPS...") running on a smooth, synchronized 2-second interval logic.
-* **🖥️ Dynamic Terminal Widget:** A custom, theme-based hero section welcoming visitors with a professional cloud-operator vibe.
-* **📊 Systems & Syllabus Grid:** A refactored layout showcasing deep capabilities across four modern enterprise pillars.
-* **🗺️ Adaptive Navigation Flow:** A clean, optimized navbar configuration for rapid navigation across skills, labs, and contact nodes.
+🌐 **Live Website:** [harishnirmalkar2128-hub.github.io/Portfolio-V2](https://harishnirmalkar2128-hub.github.io/Portfolio-V2/)
 
 ---
 
-## 🎯 Tech Stack & Core Competencies
-
-### ☁️ Cloud & Infrastructure
-* **Public Cloud:** AWS (EC2, S3, VPC), Microsoft Azure
-* **Server Administration:** Windows Server 2022, Hyper-V Virtualization
-
-### 🔒 Networking & Security
-* **Routing & Switching:** CCNA Architecture, IP Subnetting
-* **Security & Monitoring:** Fortinet Firewall policies, Wireshark Packet Analysis
-
-### 🐧 Enterprise OS & Scripting
-* **Linux Systems:** RedHat Enterprise Linux (RHEL), WSL (Windows Subsystem for Linux)
-* **Automation:** PowerShell Scripting
-
-### 🤖 AI & Modern IT Ops
-* **AI Integration:** Prompt Engineering & AI workflows
-* **Observability & ITSM:** Splunk, Grafana dashboards, ServiceNow, Zoho Service Desk
+## ✨ Key Features & UI Modules
+- **⚡ Smart Progress Preloader:** A smooth 0–100% progress bar welcoming visitors (`INITIALIZING IT INFRASTRUCTURE & SECURITY...`).
+- **🖥️ Interactive Terminal Hero:** A custom terminal-style card summarizing my current 1st-semester module status.
+- **📊 Live GitHub Activity Graph (Chart.js):** A real-time, smooth amber line graph pulling public events directly from the GitHub API—built with Chart.js so it never breaks on external image servers.
+- **🌗 Dark & Light Mode Auto-Sync:** One-click theme toggle that automatically updates all cards, text, and Chart.js graph colors instantly.
+- **📄 Built-in Resume & Certificate Viewer:** Modal pop-up previewer to inspect my resume and certifications right inside the browser.
 
 ---
 
-## 🧪 Featured Hands-on Labs (In Progress)
-1. **Hybrid Cloud Infrastructure:** Deploying and linking scalable environments across AWS and Azure.
-2. **RHEL Enterprise Deployment:** Automating secure Linux server configurations using scripts.
-3. **CCNA Networking & Firewall Lab:** Simulating secure enterprise network routing with Fortinet Firewall rules.
-4. **AI-Powered Observability Stack:** Setting up proactive monitoring dashboards using Splunk and Grafana.
+## 🛠️ Skills & Core Competencies (1st Semester)
+
+### 💻 Hardware & Troubleshooting
+- **Core Components:** Motherboard, Processor (CPU), RAM (Memory), SMPS, NIC
+- **Storage & Expansion:** Storage Types, SATA / PATA, PCIe, Cables, Ports & Slots
+- **Peripherals & Setup:** Display Devices, Printers, BIOS Configuration, Branded vs. Non-Branded PCs
+- **Safety & Diagnostics:** Anti-Static Wrist Strap (ESD Safety), Hardware Troubleshooting
+
+### 🖥️ Operating Systems (Windows & Linux)
+- **Windows Administration:** Windows 10/11 Requirements, Kiosk Mode, Copilot, Picture Password, Windows Hello
+- **Command Line:** CLI / GUI, Run Commands (`Win + R`), CMD Commands
+- **Linux Fundamentals:** Linux Flavours/Types, Basic Linux Commands, Network Adapter & IP Configuration
+- **Virtualization & Remote Access:** Virtualization, Hyper-V, RDP / XRDP, SSH
+
+### 🌐 Networking Fundamentals
+- **IP Addressing:** Types, Versions (IPv4/IPv6), Classes, Bits, Octets, Static IP
+- **Network Devices:** Router, Switch, Hub, Repeater, Firewall, Access Point, Server Rack
+- **Core Concepts:** Network Topologies, VLANs, DHCP (DORA Process)
+
+### 🛡️ Network Attacks & Cybersecurity
+- **Security Model:** CIA Triad (Confidentiality, Integrity, Availability)
+- **Traffic Analysis:** Packet Sniffing & Analysis with Wireshark
+- **Threat Awareness:** Phishing, DoS (Denial of Service), MITM (Man-in-the-Middle) Attacks
+
+### 📊 MS Office & Productivity
+- **Workplace Suite:** MS Word, MS Excel, MS PowerPoint, MS Outlook, MS Teams
 
 ---
 
-## ⚙️ Local Development Setup
-To preview or deploy this repository locally on your system:
+## 🧪 Practical Labs & Hands-On Work
+1. **PC Assembly, BIOS & Diagnostics Lab:** Hands-on hardware inspection, SMPS/motherboard setup, storage connections (SATA/PCIe), and ESD-safe troubleshooting.
+2. **OS Virtualization & Remote Access Lab:** Setting up virtual machines (Hyper-V), practicing Linux CLI basics, and connecting remotely via RDP, XRDP, and SSH.
+3. **IP Addressing, DHCP & VLAN Lab:** Configuring static IPs, understanding the DHCP DORA process, and mapping network topologies and device roles.
+4. **Wireshark Packet Analysis Lab:** Capturing network traffic in Wireshark and analyzing how threats like Phishing, DoS, and MITM affect the CIA Triad.
+
+---
+
+## ⚙️ Local Setup
+To run this portfolio locally on your machine:
 
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git](https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git)
----
 
-## ✍️ Let's Connect!
-
-| Profile Details | Links & Networks |
-| :--- | :--- |
-| **Name** 🧑‍💻 | Harish Nirmalkar |
-| **Education** 🎓 | MCA Student @ Rungta International Skills University |
-| **Let's Talk** 💬 | Open for collaborations, learning discussions, or just a friendly hi! |
-| **Professional** 💼 | [Connect on LinkedIn 🌐](https://linkedin.com/in/harish-nirmalkar-b23776394) |
+```
+```
