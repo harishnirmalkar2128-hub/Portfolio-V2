@@ -51,6 +51,14 @@ A clean, responsive, and minimalist developer portfolio designed to showcase my 
 4. **Wireshark Packet Analysis Lab:** Capturing network traffic in Wireshark and analyzing how threats like Phishing, DoS, and MITM affect the CIA Triad.
 
 ---
+---
+
+## 🔄 Changelog (V1.0 → V2.0)
+- **Real Data Upgrade:** Replaced placeholder Cloud/AI Ops text with my completed 1st-semester IT fundamentals (Hardware, OS, Networking, Cybersecurity, MS Office).
+- **Reliable GitHub Graph:** Replaced the broken external Vercel activity graph with a live **Chart.js** line graph pulling public events directly from the GitHub API.
+- **Theme Sync:** Added automatic Dark/Light mode color syncing for skill lists, cards, and chart axes.
+- **Clean Codebase:** Removed duplicate JavaScript handlers between `index.html` and `script.js`.
+
 
 ## ⚙️ Local Setup
 To run this portfolio locally on your machine:
