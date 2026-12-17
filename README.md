@@ -90,7 +90,7 @@ Open the folder:
 ```bash
 cd Portfolio-V2
 ```
-#Launch the site:
+# Launch the site:
 Open index.html directly in your browser (or use the Live Server extension in VS Code).
 
 ---
