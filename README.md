@@ -68,6 +68,18 @@ Portfolio-V2/
 ├── resume.pdf          # Built-in resume preview & download
 └── Certificate/        # Coursera & LinkedIn Learning certificates
 ```
+---
+
+## 📜 Certifications
+- **Foundations of Cybersecurity** — Coursera
+- **Advanced Linux Networking and Security** — Coursera
+- **Linux Administration and Storage** — Coursera
+- **Foundations of Linux** — Coursera
+- **Learning GitHub** — LinkedIn Learning
+- **Learning Linux Command Line** — LinkedIn Learning
+- **Microsoft Copilot: The Art of Prompt Writing** — LinkedIn Learning
+- **Communication Foundations** — LinkedIn Learning
+---
 
 # 👨‍💻 Author
 
