@@ -61,3 +61,10 @@ To run this portfolio locally on your machine:
 
 ```
 ```
+---
+# 👨‍💻 Author
+
+* **Name:** Harish Nirmalkar
+* **Course:** Master of Computer Applications (MCA)
+* **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
+* **LinkedIn:** [Harish Nirmalkar](https://www.linkedin.com/in/harish-nirmalkar2128/)
