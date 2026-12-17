@@ -59,6 +59,16 @@ To run this portfolio locally on your machine:
    ```bash
    git clone [https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git](https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git)
 ---
+## 📂 Project Structure
+```text
+Portfolio-V2/
+├── index.html          # Main structure, 1st-sem skills, labs & Chart.js graph
+├── style.css           # Cinematic sunset theme & Dark/Light mode overrides
+├── script.js           # Typing animation, smooth scroll & visitor counter
+├── resume.pdf          # Built-in resume preview & download
+└── Certificate/        # Coursera & LinkedIn Learning certificates
+```
+
 # 👨‍💻 Author
 
 * **Name:** Harish Nirmalkar
