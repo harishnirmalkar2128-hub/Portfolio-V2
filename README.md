@@ -58,9 +58,6 @@ To run this portfolio locally on your machine:
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git](https://github.com/harishnirmalkar2128-hub/Portfolio-V2.git)
-
-```
-```
 ---
 # 👨‍💻 Author
 
