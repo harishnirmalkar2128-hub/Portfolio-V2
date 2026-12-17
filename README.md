@@ -80,6 +80,12 @@ Portfolio-V2/
 - **Microsoft Copilot: The Art of Prompt Writing** — LinkedIn Learning
 - **Communication Foundations** — LinkedIn Learning
 ---
+![HTML5](https://img.shields.io/badge/HTML5-1A1817?style=for-the-badge&logo=html5&logoColor=FFA826)
+![CSS3](https://img.shields.io/badge/CSS3-1A1817?style=for-the-badge&logo=css3&logoColor=FFA826)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-1A1817?style=for-the-badge&logo=tailwindcss&logoColor=FFA826)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1817?style=for-the-badge&logo=javascript&logoColor=FFA826)
+![Chart.js](https://img.shields.io/badge/Chart.js-1A1817?style=for-the-badge&logo=chartdotjs&logoColor=FFA826)
+![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-1A1817?style=for-the-badge&logo=github&logoColor=FFA826)
 
 # 👨‍💻 Author
 
