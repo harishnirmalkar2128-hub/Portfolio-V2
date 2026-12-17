@@ -90,25 +90,23 @@ Open the folder:
 ```bash
 cd Portfolio-V2
 ```
-# Launch the site:
-Open index.html directly in your browser (or use the Live Server extension in VS Code).
+### 🚀 Launch the Site
+Open `index.html` directly in your browser (or use the **Live Server** extension in VS Code).
 
 ---
-#🔄 Changelog (V1.0 → V2.0)
-* **Real Data Upgrade:** Replaced placeholder Cloud/AI Ops text with my completed 1st-semester IT fundamentals (Hardware, OS, Networking, Cybersecurity, MS Office).
 
-* **Reliable GitHub Graph:** Replaced the broken external Vercel activity graph with a live Chart.js line graph pulling public events directly from the GitHub API.
-
-* **Theme Sync:** Added automatic Dark/Light mode color syncing for skill lists, cards, and chart axes.
-
-* **Clean Codebase:** Removed duplicate JavaScript handlers between index.html and script.js.
-
+## 🔄 Changelog (V1.0 → V2.0)
+- **Real Data Upgrade:** Replaced placeholder Cloud/AI Ops text with my completed 1st-semester IT fundamentals (Hardware, OS, Networking, Cybersecurity, MS Office).
+- **Reliable GitHub Graph:** Replaced the broken external Vercel activity graph with a live **Chart.js** line graph pulling public events directly from the GitHub API.
+- **Theme Sync:** Added automatic Dark/Light mode color syncing for skill lists, cards, and chart axes.
+- **Clean Codebase:** Removed duplicate JavaScript handlers between `index.html` and `script.js`.
 ---
-#👨‍💻 Author
-Name: Harish Nirmalkar
-Course: Master of Computer Applications (MCA)
-GitHub: @harishnirmalkar2128-hub
-LinkedIn: Harish Nirmalkar
+## 👨‍💻 Author
+
+- **Name:** Harish Nirmalkar
+- **Course:** Master of Computer Applications (MCA)
+- **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
+- **LinkedIn:** [Harish Nirmalkar](https://www.linkedin.com/in/harish-nirmalkar2128/)
 ---
 #📄 License
 This project is open source and available for learning and reference. If you found the layout helpful, feel free to leave a ⭐ Star on this repository!
