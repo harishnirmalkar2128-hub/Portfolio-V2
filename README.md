@@ -108,5 +108,7 @@ Open `index.html` directly in your browser (or use the **Live Server** extension
 - **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
 - **LinkedIn:** [Harish Nirmalkar](https://www.linkedin.com/in/harish-nirmalkar2128/)
 ---
-# 📄 License
-This project is open source and available for learning and reference. If you found the layout helpful, feel free to leave a ⭐ Star on this repository!
+
+## 📄 License
+
+This project is open source and available for learning and reference. If you found the layout helpful, feel free to leave a ⭐ **Star** on this repository!
