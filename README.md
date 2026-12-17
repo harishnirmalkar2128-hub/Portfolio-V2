@@ -87,9 +87,14 @@ Portfolio-V2/
 ![Chart.js](https://img.shields.io/badge/Chart.js-1A1817?style=for-the-badge&logo=chartdotjs&logoColor=FFA826)
 ![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-1A1817?style=for-the-badge&logo=github&logoColor=FFA826)
 
+---
+
 # 👨‍💻 Author
 
 * **Name:** Harish Nirmalkar
 * **Course:** Master of Computer Applications (MCA)
 * **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
 * **LinkedIn:** [Harish Nirmalkar](https://www.linkedin.com/in/harish-nirmalkar2128/)
+---
+## 📄 License
+This project is open source and available for learning and reference. If you found the layout helpful, feel free to leave a ⭐ **Star** on this repository!
